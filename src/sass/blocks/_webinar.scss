@@ -1,0 +1,30 @@
+.webinar {
+  padding: 50px 0;
+  background: #0f0b0b;
+  img {
+    margin: 0 auto;
+  }
+  &__wrapper {
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  &__title {
+    font-weight: 500;
+    font-size: 30px;
+    color: #fff;
+  }
+  &__subtitle {
+    font-weight: 500;
+    font-size: 23px;
+    color: #efefef;
+    text-align: center;
+    &--big {
+      font-weight: 900;
+      font-size: 36px;
+      line-height: 100%;
+      color: #f9bf3b;
+    }
+  }
+}

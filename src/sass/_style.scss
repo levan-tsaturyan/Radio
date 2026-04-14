@@ -1,0 +1,16 @@
+//*ui
+@use '/src/sass/ui/button';
+@use '/src/sass//ui/divider';
+@use '/src/sass/ui/title';
+
+//*base
+@use '/src/sass/base/basic';
+
+//*Секции
+@use '/src/sass/blocks/promo';
+@use '/src/sass/blocks/intensive';
+@use '/src/sass/blocks/info';
+@use '/src/sass/blocks/skills';
+@use '/src/sass/blocks/present';
+@use '/src/sass/blocks/webinar';
+@use '/src/sass/blocks/footer';

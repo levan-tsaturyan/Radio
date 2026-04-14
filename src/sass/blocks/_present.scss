@@ -1,0 +1,15 @@
+.present {
+  padding: 80px 0;
+  background-color: #efefef;
+  img {
+    margin: 0 auto 80px auto;
+  }
+  &__text {
+    margin-bottom: 60px;
+    font-weight: 500;
+    font-size: 30px;
+    line-height: 150%;
+    text-align: center;
+    color: #252525;
+  }
+}

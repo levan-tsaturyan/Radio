@@ -1,0 +1,35 @@
+.skills {
+  padding: 80px 0 102px 0;
+  background: url(/src/img/skills/Bg.jpg) center center / cover no-repeat;
+  &__title {
+    margin-bottom: 12px;
+    font-weight: 400;
+    font-size: 30px;
+    color: #efefef;
+  }
+  &__wrapper {
+    margin-top: 41px;
+    display: flex;
+    justify-content: space-between;
+  }
+  &__box {
+    width: 224px;
+  }
+  &__circle {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    width: 115px;
+    height: 115px;
+    background-color: #f9bf3b;
+    border-radius: 100%;
+  }
+  &__text {
+    margin-top: 20px;
+    font-weight: 300;
+    font-size: 16px;
+    text-align: center;
+    color: #efefef;
+  }
+}

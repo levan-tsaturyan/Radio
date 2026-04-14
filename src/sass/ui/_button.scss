@@ -1,0 +1,16 @@
+.btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+  width: 315px;
+  height: 72px;
+  border-radius: 4px;
+  background: linear-gradient(0deg, #ff4d00 0%, #feb05d 100%);
+  padding: 24px 68px;
+  font-weight: 500;
+  font-size: 21px;
+  color: #fff;
+  text-shadow: -1px -1px 0 rgba(0, 0, 0, 0.22);
+  text-decoration: none;
+}

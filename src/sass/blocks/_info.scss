@@ -1,0 +1,35 @@
+.info {
+  padding: 100px 0 141px 0;
+  background-color: #000000;
+  &__title {
+    margin-bottom: 16px;
+    font-weight: 900;
+    font-size: 30px;
+    text-align: right;
+    text-transform: uppercase;
+    color: #f9bf3b;
+  }
+  &__wrapper {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 19px;
+    padding-left: 390px;
+    z-index: 2;
+  }
+  &__text {
+    font-weight: 300;
+    font-size: 16px;
+    text-align: right;
+    color: #fff;
+    &--medium {
+      font-weight: 500;
+    }
+  }
+  img {
+    position: absolute;
+    top: 93px;
+    left: -83px;
+    z-index: 1;
+  }
+}
